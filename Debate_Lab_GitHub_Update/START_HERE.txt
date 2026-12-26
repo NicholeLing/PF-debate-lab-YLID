@@ -1,0 +1,64 @@
+Debate Lab · GitHub 更新指南（2026-12-26）
+
+这个包包含当前最新版的网站：六个训练模块、中英切换、正反方16个图文案例、学生寄语和右上角反馈邮箱入口。
+反馈联系人：Nichole Ling，zil12@uci.edu。
+
+一、下载与解压
+1. 将 Debate_Lab_GitHub_Update.zip 保存到电脑。
+2. 在 Mac 的“下载”文件夹中双击 ZIP 解压。
+3. 打开解压后的 Debate_Lab_GitHub_Update 文件夹，找到 PF-Lab-GitHub-Pages 文件夹。
+
+二、上传到原来的仓库
+4. 登录 GitHub，打开：
+   https://github.com/NicholeLing/PF-debate-lab-YLID
+5. 在 Code 页面确认当前分支为 main，并停留在仓库根目录。
+6. 点击文件列表上方的 Add file，然后选择 Upload files。
+7. 将解压得到的 PF-Lab-GitHub-Pages 文件夹整体拖入上传区域。
+   请上传实际文件夹，不要上传 ZIP 本身。
+   请从仓库根目录上传这个文件夹，不要先进入仓库里的同名文件夹，否则会出现多套一层目录。
+8. 上传清单中应出现以下路径（其中包括 en 与 assets 子目录）：
+   PF-Lab-GitHub-Pages/index.html
+   PF-Lab-GitHub-Pages/boot.js
+   PF-Lab-GitHub-Pages/en/app.js
+   PF-Lab-GitHub-Pages/assets/gig-life-scenes.png
+9. 在 Commit message 输入：Update Debate Lab v1.6
+   如可选择，选 Commit directly to the main branch，再点击 Commit changes。
+   如果仓库要求新分支，则按页面创建 Pull Request，审核后 Merge，再继续下面步骤。
+
+三、确认 GitHub Pages 设置
+10. 打开仓库的 Settings > Pages。
+    在 Build and deployment 中确认：
+    Source: Deploy from a branch
+    Branch: main
+    Folder: /(root)
+    如有修改，点击 Save。若原先已经按此设置发布，则无需重复更改。
+11. 打开仓库 Actions 标签，等待 Pages 的构建/部署显示绿色对勾。
+    https://github.com/NicholeLing/PF-debate-lab-YLID/actions
+12. 打开原来的网站：
+    https://nicholeling.github.io/PF-debate-lab-YLID/PF-Lab-GitHub-Pages/
+    英文论证页：
+    https://nicholeling.github.io/PF-debate-lab-YLID/PF-Lab-GitHub-Pages/?lang=en#constructive
+    如浏览器仍显示旧版，在 Mac Chrome 中按 Command + Shift + R 强制刷新。
+
+四、更新后检查
+- 顶部能切换中文 / EN。
+- 右上角显示 Nichole Ling 和 zil12@uci.edu；点击会打开邮件客户端，并不会自动发送邮件。
+- 正方与反方各8个论点都有配图、案例来源和生活追问。
+- “捍卫因果链”模块可以保存初稿、逐轮修改并查看对照。
+- en/ 和 assets/ 文件夹都已上传，图片可见。
+
+常见问题
+- 看到图片或英文内容缺失：检查 assets/、en/ 是否一起上传，并等待本次部署完成。
+- 地址不变但内容仍旧：检查 Actions 部署状态，再强制刷新。
+- 出现重复目录：正确路径应只有一层 PF-Lab-GitHub-Pages/index.html。
+- “导出练习”只导出学生作答；它不是网站源文件下载入口。
+
+说明
+- 这是完整的静态网站文件，无需安装 Node、Python 或配置 API Key 即可发布。
+- GitHub 部署版采用公开训练室标识，并延续原站的练习存储键。
+- 学生作答保存在其当前浏览器，文件包不包含任何学生作答数据。
+- ChatGPT 私密预览网址与 GitHub Pages 网址不同；更新后给学生分享上面的 GitHub Pages 地址。
+
+官方参考
+https://docs.github.com/en/repositories/working-with-files/managing-files/adding-a-file-to-a-repository
+https://docs.github.com/en/pages/getting-started-with-github-pages/configuring-a-publishing-source-for-your-github-pages-site
